@@ -1,0 +1,6 @@
+configuration:
+  public_url:
+    name: Public address
+    description: >-
+      Where phones reach Music Manager, for the links written to NFC tags
+      (for example https://music.example.com). Empty: http://<this machine>:8487.

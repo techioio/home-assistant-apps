@@ -1,0 +1,31 @@
+name: Music Manager
+version: "1.1.0"
+image: "ghcr.io/techioio/{arch}-music-manager"
+slug: music_manager
+description: Your records, CDs and cassettes with NFC tags. Tap one to play its album from Roon, Plex or Music Assistant.
+url: https://github.com/techioio/home-assistant-apps
+arch:
+  - amd64
+init: false
+startup: application
+boot: auto
+# Sidebar entry, behind Home Assistant's sign-in (and its remote access).
+ingress: true
+ingress_port: 8487
+panel_icon: mdi:record-player
+panel_title: Music Manager
+# Host network: Roon, AirPlay and Music Assistant are found and reached on the
+# LAN, and NFC readers post their scans to http://<home assistant>:8487.
+host_network: true
+# NFC scans arrive as Home Assistant tag events (no address or token to enter).
+homeassistant_api: true
+watchdog: tcp://[HOST]:[PORT:8487]
+# ssl: a certificate in /ssl/music-manager (cert.pem + key.pem) turns on HTTPS on
+# port 443 (camera scanning needs it). share: a collection placed in
+# /share/music-manager-import is imported on the next start.
+map:
+  - ssl
+  - share:rw
+options: {}
+schema:
+  public_url: url?
