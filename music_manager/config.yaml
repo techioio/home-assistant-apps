@@ -1,5 +1,5 @@
 name: Music Manager
-version: "1.1.0"
+version: "1.1.1"
 image: "ghcr.io/techioio/{arch}-music-manager"
 slug: music_manager
 description: Your records, CDs and cassettes with NFC tags. Tap one to play its album from Roon, Plex or Music Assistant.
