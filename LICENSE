@@ -1,0 +1,41 @@
+Music Manager — License
+
+Copyright (c) 2026 techioio. All rights reserved.
+
+"Music Manager" means the Home Assistant app in this repository, the container
+images published as ghcr.io/techioio/aarch64-music-manager and
+ghcr.io/techioio/amd64-music-manager, and their documentation.
+
+1. Use. You may install and use Music Manager free of charge, for personal,
+   non-commercial use, on any number of Home Assistant installations that you
+   own or manage for yourself, your household or friends.
+
+2. Not allowed without written permission:
+   - selling Music Manager, or offering it as part of a paid product or service;
+   - redistributing it, other than linking to this repository;
+   - modifying it, or distributing modified versions;
+   - removing or changing this license or copyright notices.
+   Reverse engineering is not permitted, except where the law allows it
+   regardless of this license.
+
+3. Third-party components. The container images include third-party software
+   under its own licenses, which apply to those components and are not
+   restricted by this license, among them: Node.js (MIT), Fastify (MIT),
+   Roon API libraries (Apache-2.0), zxing-wasm (MIT), Python, pyatv (MIT),
+   RapidOCR (Apache-2.0), ONNX Runtime (MIT), OpenCV (Apache-2.0), NumPy
+   (BSD-3-Clause), Debian packages (various free licenses) and FFmpeg 7.1.1
+   (LGPL-2.1-or-later). Their license texts are included in the images.
+   FFmpeg is used unmodified, built from the official source
+   (https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz) as an LGPL build with
+   only audio decoders, FLAC output and http(s) input enabled; you may
+   replace it in the image with your own build.
+
+4. No warranty. Music Manager is provided "as is", without warranty of any
+   kind, express or implied, including merchantability, fitness for a
+   particular purpose and non-infringement. In no event shall the author be
+   liable for any claim, damages or other liability arising from its use.
+
+5. Trademarks. Home Assistant, Roon, Plex, Music Assistant, Apple TV, AirPlay,
+   Discogs and MusicBrainz are trademarks of their respective owners. Music
+   Manager is an independent project and is not affiliated with or endorsed by
+   any of them.

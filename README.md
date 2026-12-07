@@ -67,6 +67,10 @@ Updates appear in Home Assistant like any other app update.
 More in the app's **Documentation** tab in Home Assistant, including your own
 address with HTTPS (for camera scanning on phones) and NFC readers.
 
+## License
+
+Free for personal, non-commercial use. See [LICENSE](LICENSE).
+
 ## Support
 
 Questions and problems: [open an issue](https://github.com/techioio/home-assistant-apps/issues).
