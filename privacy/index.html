@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Music Manager: Privacy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{font:17px/1.55 -apple-system,Helvetica,Arial,sans-serif;background:#000;color:#eee;max-width:640px;margin:10vh auto;padding:0 24px}h1,h2{font-weight:400}h2{margin-top:2em}a{color:#d4b455}</style>
+</head>
+<body>
+<h1>Music Manager: Privacy</h1>
+<p>Last updated 7 December 2026.</p>
+
+<p>Music Manager for iPhone is a remote for the Music Manager app that you run in your own
+Home Assistant. The developer does not run any server for it, does not collect any data,
+and cannot see your collection, your account or how you use the app. There is no
+advertising, no analytics and no tracking.</p>
+
+<h2>What the app stores on your iPhone</h2>
+<p>The address of your Home Assistant, the sign-in tokens Home Assistant gives the app (in
+the iPhone's Keychain), and a few settings such as the room this iPhone plays in. Removing
+the app, or Sign Out under Rooms, deletes them.</p>
+
+<h2>Where your data goes</h2>
+<p>Only to your own Home Assistant, at the address you enter. Your record collection, tags,
+rooms and music sources live there, not with the developer. When you add a record, your
+Music Manager looks it up in public catalogues (MusicBrainz, Cover Art Archive and, if you
+add a token, Discogs); that happens from your Home Assistant, under their own privacy
+policies.</p>
+
+<h2>Camera, NFC, local network and motion</h2>
+<p>The camera reads a barcode or photographs a catalogue number when you add a record; the
+photo is sent to your own Home Assistant to read the number and is not kept. NFC reads and
+writes the tag on a record when you ask it to. Local network access finds Home Assistant on
+your network. Motion makes the shelf view follow the tilt of your iPhone; it never leaves
+the iPhone.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children and collects nothing from anyone.</p>
+
+<h2>Questions</h2>
+<p>Open an issue at <a href="https://github.com/techioio/home-assistant-apps/issues">github.com/techioio/home-assistant-apps</a>.</p>
+</body>
+</html>
