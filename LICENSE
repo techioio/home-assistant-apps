@@ -24,7 +24,8 @@ ghcr.io/techioio/amd64-music-manager, and their documentation.
    Roon API libraries (Apache-2.0), zxing-wasm (MIT), Python, pyatv (MIT),
    RapidOCR (Apache-2.0), ONNX Runtime (MIT), OpenCV (Apache-2.0), NumPy
    (BSD-3-Clause), Debian packages (various free licenses) and FFmpeg 7.1.1
-   (LGPL-2.1-or-later). Their license texts are included in the images.
+   (LGPL-2.1-or-later). Their license texts are available from those projects, and
+   are included in the images from the next release.
    FFmpeg is used unmodified, built from the official source
    (https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz) as an LGPL build with
    only audio decoders, FLAC output and http(s) input enabled; you may
